@@ -1,0 +1,16 @@
+C:\Users\Denis\Documents\ITEC\1 PARCIAL\VISUAL STUDIO\CalculoAreas\bin\Debug\net10.0-windows\CalculoAreas.exe
+C:\Users\Denis\Documents\ITEC\1 PARCIAL\VISUAL STUDIO\CalculoAreas\bin\Debug\net10.0-windows\CalculoAreas.deps.json
+C:\Users\Denis\Documents\ITEC\1 PARCIAL\VISUAL STUDIO\CalculoAreas\bin\Debug\net10.0-windows\CalculoAreas.runtimeconfig.json
+C:\Users\Denis\Documents\ITEC\1 PARCIAL\VISUAL STUDIO\CalculoAreas\bin\Debug\net10.0-windows\CalculoAreas.dll
+C:\Users\Denis\Documents\ITEC\1 PARCIAL\VISUAL STUDIO\CalculoAreas\bin\Debug\net10.0-windows\CalculoAreas.pdb
+C:\Users\Denis\Documents\ITEC\1 PARCIAL\VISUAL STUDIO\CalculoAreas\obj\Debug\net10.0-windows\CalculoAreas.frmfiguras.resources
+C:\Users\Denis\Documents\ITEC\1 PARCIAL\VISUAL STUDIO\CalculoAreas\obj\Debug\net10.0-windows\CalculoAreas.csproj.GenerateResource.cache
+C:\Users\Denis\Documents\ITEC\1 PARCIAL\VISUAL STUDIO\CalculoAreas\obj\Debug\net10.0-windows\CalculoAreas.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Denis\Documents\ITEC\1 PARCIAL\VISUAL STUDIO\CalculoAreas\obj\Debug\net10.0-windows\CalculoAreas.AssemblyInfoInputs.cache
+C:\Users\Denis\Documents\ITEC\1 PARCIAL\VISUAL STUDIO\CalculoAreas\obj\Debug\net10.0-windows\CalculoAreas.AssemblyInfo.cs
+C:\Users\Denis\Documents\ITEC\1 PARCIAL\VISUAL STUDIO\CalculoAreas\obj\Debug\net10.0-windows\CalculoAreas.csproj.CoreCompileInputs.cache
+C:\Users\Denis\Documents\ITEC\1 PARCIAL\VISUAL STUDIO\CalculoAreas\obj\Debug\net10.0-windows\CalculoAreas.dll
+C:\Users\Denis\Documents\ITEC\1 PARCIAL\VISUAL STUDIO\CalculoAreas\obj\Debug\net10.0-windows\refint\CalculoAreas.dll
+C:\Users\Denis\Documents\ITEC\1 PARCIAL\VISUAL STUDIO\CalculoAreas\obj\Debug\net10.0-windows\CalculoAreas.pdb
+C:\Users\Denis\Documents\ITEC\1 PARCIAL\VISUAL STUDIO\CalculoAreas\obj\Debug\net10.0-windows\CalculoAreas.genruntimeconfig.cache
+C:\Users\Denis\Documents\ITEC\1 PARCIAL\VISUAL STUDIO\CalculoAreas\obj\Debug\net10.0-windows\ref\CalculoAreas.dll
